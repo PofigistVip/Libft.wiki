@@ -44,5 +44,5 @@
 Данная группа функций осуществляет вывод данных в их строковом представлении. Функции с постфиксом **_fd** выводят данные в указанный файловый дескриптор, а функции без данного постфикса выводят данный в **стандартный поток вывода (fd = 1)**.
 * `void ft_putchar(char c) / void ft_putchar_fd(char c, int fd)` - вывод символа.
 * `void ft_putstr(char const *s) / void ft_putstr_fd(char const *s, int fd)` - вывод строки.
-* `void ft_putendl(char const *s) / void ft_putendl_fd(char const *s, int fd)` - вывод строки и символа переноса строки (**\n**).
+* `void ft_putendl(char const *s) / void ft_putendl_fd(char const *s, int fd)` - вывод строки с последующим переносом строки (**\n**).
 * `void ft_putnbr(int n) / void ft_putnbr_fd(int n, int fd)` - вывод числа типа **int**.
