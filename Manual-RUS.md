@@ -46,3 +46,7 @@
 * `void ft_putstr(char const *s) / void ft_putstr_fd(char const *s, int fd)` - вывод строки.
 * `void ft_putendl(char const *s) / void ft_putendl_fd(char const *s, int fd)` - вывод строки с последующим переносом строки (**\n**).
 * `void ft_putnbr(int n) / void ft_putnbr_fd(int n, int fd)` - вывод числа типа **int**.
+
+## Прочие функции
+Функции не попавшие под какую-либо из классификаций.
+* `int ft_atoi(const char *str)` - 
