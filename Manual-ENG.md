@@ -41,26 +41,26 @@
 * `char *ft_strmap(char const *s, char (*f)(char))` - составляет новую строку путем получения символов от функции **f**, которая проходит по всем символам исходной строки.
 * `char *ft_strmapi(char const *s, char (*f)(unsigned int, char))` - работает аналогично **ft_strmap**, но функция-обработчик также получает порядковый номер символа в исходной строке.
 
-## Функции вывода
-Данная группа функций осуществляет вывод данных в их строковом представлении. Функции с постфиксом **_fd** выводят данные в указанный файловый дескриптор, а функции без данного постфикса выводят данный в **стандартный поток вывода (fd = 1)**.
-* `void ft_putchar(char c) / void ft_putchar_fd(char c, int fd)` - вывод символа.
-* `void ft_putstr(char const *s) / void ft_putstr_fd(char const *s, int fd)` - вывод строки.
-* `int ft_putstrn(char *str, int n) / int ft_putstrn_fd(int fd, char *str, int n)` - вывод **n** символов строки **str**. _Ровно **n** символов будет выведено, даже в том случае, если длина строки меньше указанного числа_.
-* `void ft_putendl(char const *s) / void ft_putendl_fd(char const *s, int fd)` - вывод строки с последующим переносом строки (**\n**).
-* `void ft_putnbr(int n) / void ft_putnbr_fd(int n, int fd)` - вывод числа типа **int**.
-* `void ft_setcolor(t_ccolor backg, t_ccolor foreg) / void ft_setcolor_fd(int fd, t_ccolor backg, t_ccolor foreg)` - изменение цветов фона и/или текста. Для изменения используются управляющие последовательности ANSI. _Некоторые терминалы могут не поддерживать или поддерживать не полностью функционал данных функций!_  
+## Output functions
+This group of functions outputs data in their string representation. Functions with the postfix **_fd**  output data to the specified file descriptor, and functions without this postfix output data to the **standard output stream (fd = 1)**.
+* `void ft_putchar(char c) / void ft_putchar_fd(char c, int fd)` - to output symbol.
+* `void ft_putstr(char const *s) / void ft_putstr_fd(char const *s, int fd)` - to output string.
+* `int ft_putstrn(char *str, int n) / int ft_putstrn_fd(int fd, char *str, int n)` - to output **n** characters of the string **str**. Exactly **n** characters will be printed, even if the length of the string is less than the specified number.
+* `void ft_putendl(char const *s) / void ft_putendl_fd(char const *s, int fd)` - string output followed by line break (**\n**).
+* `void ft_putnbr(int n) / void ft_putnbr_fd(int n, int fd)` - to output a number of type **int**.
+* `void ft_setcolor(t_ccolor backg, t_ccolor foreg) / void ft_setcolor_fd(int fd, t_ccolor backg, t_ccolor foreg)` - change background and/or text colors. The ANSI escape codes are used for the change. _Some terminals may not support or not fully support these functions!_  
 
-**Таблица цветов (t_ccolor):**
-  - cc_current - текущий цвет (оставить без изменения)
-  - cc_default - цвет по умолчанию
-  - cc_black - чёрный
-  - cc_red - красный
-  - cc_green - зеленый
-  - cc_yellow - желтый
-  - cc_blue - синий
-  - cc_magenta - пурпурный
-  - cc_cyan - сине-зелёный
-  - cc_white - белый
+**Color table (t_ccolor):**
+  - cc_current - current color(leave unchanged)
+  - cc_default - default color
+  - cc_black - black
+  - cc_red - red
+  - cc_green - green
+  - cc_yellow - yellow
+  - cc_blue - blue
+  - cc_magenta - magenta
+  - cc_cyan - cyan
+  - cc_white - white
 
 ## Прочие функции
 Функции не попавшие под какую-либо из классификаций.
