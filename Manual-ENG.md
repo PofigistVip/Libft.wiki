@@ -12,34 +12,34 @@
 * `void *ft_memchr(const void *s, int c, size_t n)` - searches in **n** bytes starting with **s** (unsigned char)**c**. Returns a pointer to a byte **c** if it was found and returns **NULL** if **c** is not in the specified range.
 * `int ft_memcmp(const void *s1, const void *s2, size_t n)` - compares **n** bytes between **s1** and **s2*. Returns 0 if memory ranges are the same and (unsigned char)s1 - (unsigned char)s2 if different bytes were encountered.
 
-## Функции работы со строками
-Строкой принято считать последовательность символов оканчивающуюся нулевым символом (нуль-терминатором) - признаком конца строки.
-* `char *ft_strnew(size_t size)` - возвращает зануленный блок памяти размера **size + 1** (1 байт для нуль-терминатора). Возвращает **NULL** в случае ошибки.
-* `void ft_strclr(char *s)` - зануляет строку **s**.
-* `void ft_strdel(char **as)` - освобождает память по переданному указателю и зануляет его.
-* `size_t ft_strlen(const char *s)` - возвращает длину строки - количество байт до нуль-терминатора.
-* `char *ft_strdup(const char *s1)` - возвращает копию строки **s1** или **NULL** в случае ошибки.
-* `char *ft_strcpy(char *dst, const char *src)` - копирует содержимое строки **src** в **dst**. Ожидается, что в dst выделено достаточно памяти для **src**. Возвращает указатель на **dst**.
-* `char *ft_strncpy(char *dst, const char *src, size_t len)` - копирует **len** символов из **src** в **dst**. Если строка **src** короче **len** оставшаяся часть **dst** будет заполнена нуль-терминаторами. Возвращает указатель на **dst**.
-* `char *ft_strcat(char *s1, const char *s2)` - добавляет содержимое строки **s2** в конец строки **s1**. Ожидается, что под строку **s1** выделено достаточно памяти. Возвращает указатель на **s1**.
-* `char *ft_strncat(char *s1, const char *s2, size_t n)` - добавляет **n** символов строки **s2** в конец строки **s1** или меньше, если **s2** короче. Ожидается, что под строку **s1** выделено достаточно памяти. Возвращает указатель на **s1**.
+## String functions
+A string is considered to be a sequence of characters ending with a zero character (null-terminator) - a sign of the end of the line.
+* `char *ft_strnew(size_t size)` - returns a zeroed memory block of size **size + 1** (1 byte for a null-terminator). Returns **NULL** in case of error.
+* `void ft_strclr(char *s)` - zero the string **s**.
+* `void ft_strdel(char **as)` - frees the memory for the given pointer and resets it.
+* `size_t ft_strlen(const char *s)` - returns the length of the string - the number of bytes to null-terminator.
+* `char *ft_strdup(const char *s1)` - returns a copy of the string **s1** or **NULL** in case of an error.
+* `char *ft_strcpy(char *dst, const char *src)` - copies the contents of **src** to **dst**. **dst** is expected to have sufficient memory allocated for **src**. Returns a pointer to **dst**.
+* `char *ft_strncpy(char *dst, const char *src, size_t len)` - copies **len** characters from **src** to **dst**. If the string **src** shorter than **len** remainder **dst** is filled with null-terminators. Returns a pointer to **dst**.
+* `char *ft_strcat(char *s1, const char *s2)` - adds the contents of **s2** to the end of **s1**. It is expected that sufficient memory is allocated for the string **s1**. Returns a pointer to **s1**.
+* `char *ft_strncat(char *s1, const char *s2, size_t n)` - adds **n** characters of **s2** to the end of **s1** or less if **s2** is shorter. It is expected that sufficient memory is allocated for the string **s1**. Returns a pointer to **s1**.
 * `size_t ft_strlcat(char *dst, const char *src, size_t size)` -
-* `char *ft_strchr(const char *s, int c)` - ищет **(unsigned char)c** в строке **s** и возвращает указатель на него или **NULL**, если данный символ не был найден.
-* `char *ft_strrchr(const char *s, int c)` - работает аналогично **ft_strchr**, но осуществляет поиск символа с конца строки в начало.
-* `char *ft_strstr(const char *haystack, const char *needle)` - в строке **haystack** ищет подстроку **needle** и возвращает указатель на начало найденного совпадения, иначе **NULL**.
-* `char *ft_strnstr(const char *haystack, const char *needle, size_t len)` - работает аналогично **ft_strstr**, но ограничивается **len** символами строки **haystack**.
-* `int ft_strcmp(const char *s1, const char *s2)` - сравнивает строки **s1** и **s2** и возвращает разность кодов символов первого несовпадения. Вернёт NULL, если строки одинаковы.
-* `int ft_strncmp(const char *s1, const char *s2, size_t n)` - работает аналогично **ft_strcmp**, но не сравнивает более **n** символов.
-* `int ft_strequ(char const *s1, char const *s2)` - возвращает **единицу (1)** если строки **s1** и **s2** одинаковы, иначе возвращает **ноль (0)**.
-* `int ft_strnequ(char const *s1, char const *s2, size_t n)` - работает аналогично **ft_strequ**, но сравнивает не более **n** символов.
-* `char *ft_strsub(char const *s, unsigned int start, size_t len)` - копирует часть строки **s** начинающуюся с **start-ого** символа длиною в **len** символов и возвращает указатель на эту копию. Возвращает **NULL** в случае ошибки.
-* `char *ft_strjoin(char const *s1, char const *s2)` - возвращает указатель на строку являющуюся результатом присоединения строки **s2** к строке **s1** или NULL в случае ошибки.
-* `char *ft_strtrim(char const *s)` - удаляет пробельные символы (пробел, \t, \n) из начала и конца строки **s** и возвращает указатель на эту измененную копию. Возвращает **NULL** в случае ошибки.
-* `char **ft_strsplit(char const *s, char c)` - делит строку **s** по символу-разделителю **c** на массив строк и возвращает указатель на его начало. Последним элементом такого массива всегда является **NULL**.
-* `void ft_striter(char *s, void (*f)(char*))` - для каждого символа в строке **s** применяет функцию **f** в которую передается указатель на данный символ.
-* `void ft_striteri(char *s, void (*f)(unsigned int, char *))` - работает аналогично **ft_striter**, но передает в функцию также порядковый номер символа в строке.
-* `char *ft_strmap(char const *s, char (*f)(char))` - составляет новую строку путем получения символов от функции **f**, которая проходит по всем символам исходной строки.
-* `char *ft_strmapi(char const *s, char (*f)(unsigned int, char))` - работает аналогично **ft_strmap**, но функция-обработчик также получает порядковый номер символа в исходной строке.
+* `char *ft_strchr(const char *s, int c)` - searches for **(unsigned char)c** in the string **s** and returns a pointer to it or **NULL** if the character was not found.
+* `char *ft_strrchr(const char *s, int c)` - works similar to **ft_strchr**, but it searches for a symbol with the end of the string to the beginning.
+* `char *ft_strstr(const char *haystack, const char *needle)` - in the string **haystack** looks for a substring **needle** and returns a pointer to the beginning of the found match, otherwise **NULL**.
+* `char *ft_strnstr(const char *haystack, const char *needle, size_t len)` - works similarly to **ft_strstr**, but is limited to **len** string characters **haystack**.
+* `int ft_strcmp(const char *s1, const char *s2)` - compares the strings **s1** and **s2** and returns the difference between the character codes of the first mismatch. Returns 0 if the rows are the same.
+* `int ft_strncmp(const char *s1, const char *s2, size_t n)` - works similarly to **ft_strcmp**, but does not compare more than **n** characters.
+* `int ft_strequ(char const *s1, char const *s2)` - returns **one (1)** if * *s1** and **s2* are the same, otherwise returns **zero (0)**.
+* `int ft_strnequ(char const *s1, char const *s2, size_t n)` - works similarly to **ft_strequ**, but compares no more than **n** characters.
+* `char *ft_strsub(char const *s, unsigned int start, size_t len)` - copies the part of the string **s** beginning with **start-nd** character of length * *len** characters and returns a pointer to this copy. Returns **NULL** in case of error.
+* `char *ft_strjoin(char const *s1, char const *s2)` - returns a pointer to a string that is the result of appending the string **s2** to the string **s1** or NULL if an error occurs.
+* `char *ft_strtrim(char const *s)` - removes whitespace characters (space, \t, \n) from the beginning and end of **s** and returns a pointer to this modified copy. Returns **NULL** in case of error.
+* `char **ft_strsplit(char const *s, char c)` - divides the string **s** by the delimiter character **c** into an array of strings and returns a pointer to its beginning. The last element of such an array is always **NULL**.
+* `void ft_striter(char *s, void (*f)(char*))` - for each character in the string **s** applies the function **f** to which the pointer to this character is passed.
+* `void ft_striteri(char *s, void (*f)(unsigned int, char *))` - it works similarly to **ft_striter**, but also passes the ordinal number of the character in the string to the function.
+* `char *ft_strmap(char const *s, char (*f)(char))` - creates a new string by getting characters from the **f** function, which runs through all the characters in the original string.
+* `char *ft_strmapi(char const *s, char (*f)(unsigned int, char))` - works similarly to **ft_strmap**, but **f** also gets the sequence number of the character in the original string.
 
 ## Output functions
 This group of functions outputs data in their string representation. Functions with the postfix **_fd**  output data to the specified file descriptor, and functions without this postfix output data to the **standard output stream (fd = 1)**.
