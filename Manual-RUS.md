@@ -28,7 +28,7 @@
 * `char *ft_strrchr(const char *s, int c)` - работает аналогично **ft_strchr**, но осуществляет поиск символа с конца строки в начало.
 * `char *ft_strstr(const char *haystack, const char *needle)` - в строке **haystack** ищет подстроку **needle** и возвращает указатель на начало найденного совпадения, иначе **NULL**.
 * `char *ft_strnstr(const char *haystack, const char *needle, size_t len)` - работает аналогично **ft_strstr**, но ограничивается **len** символами строки **haystack**.
-* `int ft_strcmp(const char *s1, const char *s2)` - сравнивает строки **s1** и **s2** и возвращает разность кодов символов первого несовпадения. Вернёт NULL, если строки одинаковы.
+* `int ft_strcmp(const char *s1, const char *s2)` - сравнивает строки **s1** и **s2** и возвращает разность кодов символов первого несовпадения. Вернёт 0, если строки одинаковы.
 * `int ft_strncmp(const char *s1, const char *s2, size_t n)` - работает аналогично **ft_strcmp**, но не сравнивает более **n** символов.
 * `int ft_strequ(char const *s1, char const *s2)` - возвращает **единицу (1)** если строки **s1** и **s2** одинаковы, иначе возвращает **ноль (0)**.
 * `int ft_strnequ(char const *s1, char const *s2, size_t n)` - работает аналогично **ft_strequ**, но сравнивает не более **n** символов.
