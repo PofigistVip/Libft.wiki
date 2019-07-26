@@ -1,6 +1,6 @@
 # Welcome to the Libft wiki!
 
-## Функции работы с памятью
+## Memory functions
 * `void *ft_memalloc(size_t size)` - allocates a zeroed memory block of size **size** and returns a pointer to its beginning. Returns NULL if no memory has been allocated.
 * `void ft_memdel(void **ap)` - frees the memory for the passed pointer and nulls the pointer.
 * `void *ft_realloc(void *src, size_t old_size, size_t new_size)` - allocates a memory block of the new size, and copies the data from the **src**. The **srs** block is freed. Returns a pointer to a new memory block or **NULL** in case of an error.
