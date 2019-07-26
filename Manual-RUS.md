@@ -39,3 +39,10 @@
 * `void ft_striteri(char *s, void (*f)(unsigned int, char *))` - работает аналогично **ft_striter**, но передает в функцию также порядковый номер символа в строке.
 * `char *ft_strmap(char const *s, char (*f)(char))` - составляет новую строку путем получения символов от функции **f**, которая проходит по всем символам исходной строки.
 * `char *ft_strmapi(char const *s, char (*f)(unsigned int, char))` - работает аналогично **ft_strmap**, но функция-обработчик также получает порядковый номер символа в исходной строке.
+
+## Функции вывода
+Данная группа функций осуществляет вывод данных в их строковом представлении. Функции с постфиксом **_fd** выводят данные в указанный файловый дескриптор, а функции без данного постфикса выводят данный в **стандартный поток вывода (fd = 1)**.
+* `void ft_putchar(char c) / void ft_putchar_fd(char c, int fd)` - вывод символа.
+* `void ft_putstr(char const *s) / void ft_putstr_fd(char const *s, int fd)` - вывод строки.
+* `void ft_putendl(char const *s) / void ft_putendl_fd(char const *s, int fd)` - вывод строки и символа переноса строки (**\n**).
+* `void ft_putnbr(int n) / void ft_putnbr_fd(int n, int fd)` - вывод числа типа **int**.
