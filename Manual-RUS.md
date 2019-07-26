@@ -48,19 +48,19 @@
 * `int ft_putstrn(char *str, int n) / int ft_putstrn_fd(int fd, char *str, int n)` - вывод **n** символов строки **str**. _Ровно **n** символов будет выведено, даже в том случае, если длина строки меньше указанного числа_.
 * `void ft_putendl(char const *s) / void ft_putendl_fd(char const *s, int fd)` - вывод строки с последующим переносом строки (**\n**).
 * `void ft_putnbr(int n) / void ft_putnbr_fd(int n, int fd)` - вывод числа типа **int**.
-* `void ft_setcolor(t_ccolor backg, t_ccolor foreg) / void ft_setcolor_fd(int fd, t_ccolor backg, t_ccolor foreg)` - изменение цвета фона и/или шрифта вывода. Для изменения используются управляющие последовательности ANSI. _Некоторые терминалы могут не поддерживать или поддерживать не полностью функционал данных функций!_
+* `void ft_setcolor(t_ccolor backg, t_ccolor foreg) / void ft_setcolor_fd(int fd, t_ccolor backg, t_ccolor foreg)` - изменение цвета фона и/или шрифта вывода. Для изменения используются управляющие последовательности ANSI. _Некоторые терминалы могут не поддерживать или поддерживать не полностью функционал данных функций!_  
 
-### Таблица цветов (t_ccolor):
-* cc_current - текущий цвет (оставить без изменения)
-* cc_default - цвет по умолчанию
-* cc_black - чёрный
-* cc_red - красный
-* cc_green - зеленый
-* cc_yellow - желтый
-* cc_blue - синий
-* cc_magenta - пурпурный
-* cc_cyan - сине-зелёный
-* cc_white - белый
+**Таблица цветов (t_ccolor):**
+**  cc_current - текущий цвет (оставить без изменения)
+** cc_default - цвет по умолчанию
+** cc_black - чёрный
+** cc_red - красный
+** cc_green - зеленый
+** cc_yellow - желтый
+** cc_blue - синий
+** cc_magenta - пурпурный
+** cc_cyan - сине-зелёный
+** cc_white - белый
 
 ## Прочие функции
 Функции не попавшие под какую-либо из классификаций.
