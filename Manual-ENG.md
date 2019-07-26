@@ -62,15 +62,15 @@ This group of functions outputs data in their string representation. Functions w
   - cc_cyan - cyan
   - cc_white - white
 
-## Прочие функции
-Функции не попавшие под какую-либо из классификаций.
-* `int ft_atoi(const char *str)` - переводит строку **str** в число, если возможно. Число из строки извлекается с учётом следующих правил:
-1. Перед числом в строке допускаются пробельные символы. (Строка " 52" эквивалентна числу 52).
-1. После числа допускаются любые другие символы. (Строка "688ft32" эквивалентна числу 688).
-* `char *ft_itoa(int n)` - переводит число типа int в строку. Возвращает NULL в случае ошибки выделения памяти.
-* `int ft_isalpha(int c)` - возвращает ненулевое значение, если символ **c** является символом английского алфавита.
-* `int ft_isdigit(int c)` - возвращает ненулевое значение, если символ **c** является цифрой.
-* `int ft_isalnum(int c)` - возвращает ненулевое значение, если символ **c** является символом английского алфавита или цифрой.
-* `int ft_isascii(int c)` - возвращает ненулевое значение, если код **c** принадлежит к ASCII таблице символов.
-* `int ft_isprint(int c)` - возвращает ненулевое значение, если символ **c** является печатным.
-* `int ft_isint(const char *str)` - возвращает единицу (1), если переданная строка является числом и может быть корректно конвертирована в число функцией **ft_atoi**, иначе возвращает ноль (0).
+## Other functions
+Functions not covered by any of the classifications.
+* `int ft_atoi(const char *str)` - translates the string **str** to a number if possible. The number from the string is extracted according to the following rules:
+1. White space characters are allowed before the number in the string. (The string " 52" is equivalent to the number 52).
+1. Any other characters are allowed after the number. (The string "688ft32" is equivalent to 688).
+* `char *ft_itoa(int n)` - translates a number of type int into a string. Returns NULL if memory allocation fails.
+* `int ft_isalpha(int c)` - returns a nonzero value if **c** is an English alphabet character.
+* `int ft_isdigit(int c)` - returns a nonzero value if **c** is a digit.
+* `int ft_isalnum(int c)` - returns a nonzero value if **c** is an English alphabet character or a digit.
+* `int ft_isascii(int c)` - returns a nonzero value if the * *c** code belongs to the ASCII character table.
+* `int ft_isprint(int c)` - returns a nonzero value if **c** is printed.
+* `int ft_isint(const char *str)` - returns one (1) if the given string is a number and can be correctly converted to a number by the **ft_atoi** function, otherwise returns zero (0).
