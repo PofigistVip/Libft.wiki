@@ -1,16 +1,16 @@
 # Welcome to the Libft wiki!
 
 ## Функции работы с памятью
-* `void *ft_memalloc(size_t size)` - выделяет зануленный блок памяти размера **size** и возвращает указатель на его начало. Возвращает NULL если память не была выделена.
-* `void ft_memdel(void **ap)` - освобождает память по переданному указатели и зануляет этот указатель.
-* `void *ft_realloc(void *src, size_t old_size, size_t new_size)` - выделяет блок памяти нового размера и копирует в него данные из **src**. Блок **src** освобождается. Возвращает указатель на новый блок памяти или **NULL** в случае ошибки.
-* `void ft_bzero(void *s, size_t n)` - зануляет **n** байт памяти начиная с адреса переданного указателем **s**.
-* `void *ft_memset(void *b, int c, size_t len)` - устанавливает **len** байт начиная с адреса **b** в значение (unsigned char)**c**. Возвращает указатель на начало блока (**b**).
-* `void *ft_memcpy(void *dst, const void *src, size_t n)` - копирует **n** байт из блока **src** в блок **dst**. Возвращает указатель на **dst**. Для копирования данных в пересекающихся диапазонах адресов (в таких случаях используйте **ft_memmove**).
-* `void *ft_memmove(void *dst, const void *src, size_t len)` - работает аналогично функции ft_memcpy, но корректно копирует данные при пересекающихся диапазонах памяти.
-* `void *ft_memccpy(void *dst, const void *src, int c, size_t n)` - копирует **n** байт из **src** в **dst**. Если в процессе копирования встретится (unsigned char)**c** байт запись прекратится. Возвращает **NULL**, если не был встречен **c** байт, иначе - возвращает указатель на байт в пространстве **dst** расположенный после скопированного **с** байта.
-* `void *ft_memchr(const void *s, int c, size_t n)` - ищет в **n** байтах начиная с **s** (unsigned char)**c**. Возвращает указатель на байт **c**, если он был найден и возвращает **NULL** если **c** нет в заданном диапазоне.
-* `int ft_memcmp(const void *s1, const void *s2, size_t n)` - сравнивает **n** байт между **s1** и **s2**. Возвращает 0 если диапазоны памяти одинаковы и (unsigned char)s1 - (unsigned char)s2 если были встречены разные байты.
+* `void *ft_memalloc(size_t size)` - allocates a zeroed memory block of size **size** and returns a pointer to its beginning. Returns NULL if no memory has been allocated.
+* `void ft_memdel(void **ap)` - frees the memory for the passed pointer and nulls the pointer.
+* `void *ft_realloc(void *src, size_t old_size, size_t new_size)` - allocates a memory block of the new size, and copies the data from the **src**. The **srs** block is freed. Returns a pointer to a new memory block or **NULL** in case of an error.
+* `void ft_bzero(void *s, size_t n)` - sets in 0x0 **n** bytes of memory starting from the address passed by the pointer **s**.
+* `void *ft_memset(void *b, int c, size_t len)` - sets the **len** bytes starting with the **b** address to value (unsigned char)**c**. Returns a pointer to the beginning of the block (**b**).
+* `void *ft_memcpy(void *dst, const void *src, size_t n)` - copies **n** bytes from **src** block to **dst**block. Returns a pointer to **dst**. To copy data in overlapping address ranges use **ft_memmove**.
+* `void *ft_memmove(void *dst, const void *src, size_t len)` - has the same function as ft_memcpy, but properly copy data in overlapping ranges of memory.
+* `void *ft_memccpy(void *dst, const void *src, int c, size_t n)` - copies **n** bytes from **src** to **dst**. If the copy process will found (unsigned char)**c** byte, the recording will stop. Returns **NULL** if **c** byte was not discovered, otherwise returns a pointer to a byte in the space **dst** located after the copied **C* byte.
+* `void *ft_memchr(const void *s, int c, size_t n)` - searches in **n** bytes starting with **s** (unsigned char)**c**. Returns a pointer to a byte **c** if it was found and returns **NULL** if **c** is not in the specified range.
+* `int ft_memcmp(const void *s1, const void *s2, size_t n)` - compares **n** bytes between **s1** and **s2*. Returns 0 if memory ranges are the same and (unsigned char)s1 - (unsigned char)s2 if different bytes were encountered.
 
 ## Функции работы со строками
 Строкой принято считать последовательность символов оканчивающуюся нулевым символом (нуль-терминатором) - признаком конца строки.
